@@ -13,3 +13,5 @@ This repository tracks my learning progress and project development journey.
 - `/docs` - Learning notes
 - `/examples` - Code examples
 - `/practice` - Algorithm practice
+
+<!-- Updated on 2024-09-02 -->
