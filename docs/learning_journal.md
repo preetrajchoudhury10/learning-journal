@@ -27,3 +27,16 @@
 - Apply Git workflows in project
 - Explore advanced topics
 
+
+## 2024-09-12 - Session 3
+**Topic:** Web development
+
+**Key Learnings:**
+- Studied Web development concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Web development in project
+- Explore advanced topics
+
