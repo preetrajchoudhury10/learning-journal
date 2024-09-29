@@ -79,3 +79,16 @@
 - Apply Python programming in project
 - Explore advanced topics
 
+
+## 2024-09-29 - Session 1
+**Topic:** Cloud computing
+
+**Key Learnings:**
+- Studied Cloud computing concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Cloud computing in project
+- Explore advanced topics
+
