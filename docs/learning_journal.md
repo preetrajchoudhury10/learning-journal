@@ -144,3 +144,16 @@
 - Apply Cloud computing in project
 - Explore advanced topics
 
+
+## 2024-10-14 - Session 1
+**Topic:** Software architecture
+
+**Key Learnings:**
+- Studied Software architecture concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Software architecture in project
+- Explore advanced topics
+
