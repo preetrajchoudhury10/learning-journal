@@ -157,3 +157,16 @@
 - Apply Software architecture in project
 - Explore advanced topics
 
+
+## 2024-10-15 - Session 1
+**Topic:** Git workflows
+
+**Key Learnings:**
+- Studied Git workflows concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Git workflows in project
+- Explore advanced topics
+
