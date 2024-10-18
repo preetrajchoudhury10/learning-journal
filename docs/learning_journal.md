@@ -183,3 +183,16 @@
 - Apply API development in project
 - Explore advanced topics
 
+
+## 2024-10-18 - Session 2
+**Topic:** API development
+
+**Key Learnings:**
+- Studied API development concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply API development in project
+- Explore advanced topics
+
