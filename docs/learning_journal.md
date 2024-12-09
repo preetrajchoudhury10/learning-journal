@@ -365,3 +365,16 @@
 - Apply Data structures in project
 - Explore advanced topics
 
+
+## 2024-12-09 - Session 1
+**Topic:** Algorithms
+
+**Key Learnings:**
+- Studied Algorithms concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Algorithms in project
+- Explore advanced topics
+
