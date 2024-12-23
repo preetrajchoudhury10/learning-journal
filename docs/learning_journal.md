@@ -430,3 +430,16 @@
 - Apply Database design in project
 - Explore advanced topics
 
+
+## 2024-12-23 - Session 3
+**Topic:** Git workflows
+
+**Key Learnings:**
+- Studied Git workflows concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Git workflows in project
+- Explore advanced topics
+
