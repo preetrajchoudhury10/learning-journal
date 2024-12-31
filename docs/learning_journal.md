@@ -469,3 +469,16 @@
 - Apply Cloud computing in project
 - Explore advanced topics
 
+
+## 2024-12-31 - Session 2
+**Topic:** Frontend frameworks
+
+**Key Learnings:**
+- Studied Frontend frameworks concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Frontend frameworks in project
+- Explore advanced topics
+
