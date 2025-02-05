@@ -638,3 +638,16 @@
 - Apply Backend development in project
 - Explore advanced topics
 
+
+## 2025-02-05 - Session 1
+**Topic:** Machine learning
+
+**Key Learnings:**
+- Studied Machine learning concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Machine learning in project
+- Explore advanced topics
+
