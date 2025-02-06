@@ -651,3 +651,16 @@
 - Apply Machine learning in project
 - Explore advanced topics
 
+
+## 2025-02-06 - Session 3
+**Topic:** Testing
+
+**Key Learnings:**
+- Studied Testing concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Testing in project
+- Explore advanced topics
+
