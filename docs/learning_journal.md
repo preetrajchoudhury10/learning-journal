@@ -755,3 +755,16 @@
 - Apply API development in project
 - Explore advanced topics
 
+
+## 2025-02-25 - Session 2
+**Topic:** Web development
+
+**Key Learnings:**
+- Studied Web development concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Web development in project
+- Explore advanced topics
+
