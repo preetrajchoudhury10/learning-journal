@@ -781,3 +781,16 @@
 - Apply Python programming in project
 - Explore advanced topics
 
+
+## 2025-02-27 - Session 1
+**Topic:** Database design
+
+**Key Learnings:**
+- Studied Database design concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Database design in project
+- Explore advanced topics
+
