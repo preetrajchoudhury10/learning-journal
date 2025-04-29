@@ -976,3 +976,16 @@
 - Apply Python programming in project
 - Explore advanced topics
 
+
+## 2025-04-29 - Session 3
+**Topic:** Frontend frameworks
+
+**Key Learnings:**
+- Studied Frontend frameworks concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Frontend frameworks in project
+- Explore advanced topics
+
