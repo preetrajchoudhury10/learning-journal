@@ -1041,3 +1041,16 @@
 - Apply Data structures in project
 - Explore advanced topics
 
+
+## 2025-05-07 - Session 3
+**Topic:** Software architecture
+
+**Key Learnings:**
+- Studied Software architecture concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Software architecture in project
+- Explore advanced topics
+
