@@ -1067,3 +1067,16 @@
 - Apply Database design in project
 - Explore advanced topics
 
+
+## 2025-05-11 - Session 1
+**Topic:** Testing
+
+**Key Learnings:**
+- Studied Testing concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Testing in project
+- Explore advanced topics
+
