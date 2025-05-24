@@ -1119,3 +1119,16 @@
 - Apply Software architecture in project
 - Explore advanced topics
 
+
+## 2025-05-24 - Session 2
+**Topic:** Database design
+
+**Key Learnings:**
+- Studied Database design concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Database design in project
+- Explore advanced topics
+
