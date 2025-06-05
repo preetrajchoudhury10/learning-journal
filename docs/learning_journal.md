@@ -1158,3 +1158,16 @@
 - Apply Data structures in project
 - Explore advanced topics
 
+
+## 2025-06-05 - Session 3
+**Topic:** DevOps
+
+**Key Learnings:**
+- Studied DevOps concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply DevOps in project
+- Explore advanced topics
+
