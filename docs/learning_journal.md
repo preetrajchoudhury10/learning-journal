@@ -1379,3 +1379,16 @@
 - Apply Web development in project
 - Explore advanced topics
 
+
+## 2025-07-18 - Session 2
+**Topic:** Machine learning
+
+**Key Learnings:**
+- Studied Machine learning concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Machine learning in project
+- Explore advanced topics
+
