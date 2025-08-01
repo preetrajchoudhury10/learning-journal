@@ -1444,3 +1444,16 @@
 - Apply Machine learning in project
 - Explore advanced topics
 
+
+## 2025-08-01 - Session 3
+**Topic:** Cloud computing
+
+**Key Learnings:**
+- Studied Cloud computing concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Cloud computing in project
+- Explore advanced topics
+
