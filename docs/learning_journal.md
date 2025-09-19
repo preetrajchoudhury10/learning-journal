@@ -1652,3 +1652,16 @@
 - Apply Data structures in project
 - Explore advanced topics
 
+
+## 2025-09-19 - Session 1
+**Topic:** Data structures
+
+**Key Learnings:**
+- Studied Data structures concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Data structures in project
+- Explore advanced topics
+
