@@ -1665,3 +1665,16 @@
 - Apply Data structures in project
 - Explore advanced topics
 
+
+## 2025-09-19 - Session 3
+**Topic:** Algorithms
+
+**Key Learnings:**
+- Studied Algorithms concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Algorithms in project
+- Explore advanced topics
+
