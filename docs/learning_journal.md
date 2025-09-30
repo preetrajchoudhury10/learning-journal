@@ -1756,3 +1756,16 @@
 - Apply Web development in project
 - Explore advanced topics
 
+
+## 2025-09-30 - Session 1
+**Topic:** Frontend frameworks
+
+**Key Learnings:**
+- Studied Frontend frameworks concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Frontend frameworks in project
+- Explore advanced topics
+
