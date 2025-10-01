@@ -1782,3 +1782,16 @@
 - Apply Data structures in project
 - Explore advanced topics
 
+
+## 2025-10-01 - Session 2
+**Topic:** Cloud computing
+
+**Key Learnings:**
+- Studied Cloud computing concepts
+- Practiced with code examples
+- Reviewed best practices
+
+**Next Steps:**
+- Apply Cloud computing in project
+- Explore advanced topics
+
